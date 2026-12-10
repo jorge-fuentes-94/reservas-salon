@@ -9,6 +9,8 @@ import com.salon.reservas.entity.TramoServicio;
 public interface TramoServicioRepository extends JpaRepository<TramoServicio, Long> {
     
     List<TramoServicio> findByServicioIdOrderByOrdenAsc(Long servicioId);
-    
+    void deleteByServicioId(Long servicioId);
+
+
 
 }
